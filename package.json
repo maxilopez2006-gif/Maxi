@@ -1,0 +1,12 @@
+{
+    "name": "Proyecto_1",
+    "description": "Test opción proyecto",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "NewProy.json",
+            "credentialsFile": "NewProy_cred.json"
+        }
+    }
+}

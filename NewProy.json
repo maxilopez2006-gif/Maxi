@@ -1004,6 +1004,71 @@
         ]
     },
     {
+        "id": "8f7464b22d129fec",
+        "type": "inject",
+        "z": "3a8e974d523801fe",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 220,
+        "wires": [
+            [
+                "fe55bbeb8b0a0100"
+            ]
+        ]
+    },
+    {
+        "id": "fe55bbeb8b0a0100",
+        "type": "function",
+        "z": "3a8e974d523801fe",
+        "name": "function 9",
+        "func": "\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 220,
+        "wires": [
+            [
+                "3be6efac5ea91516"
+            ]
+        ]
+    },
+    {
+        "id": "3be6efac5ea91516",
+        "type": "debug",
+        "z": "3a8e974d523801fe",
+        "name": "debug 29",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 220,
+        "wires": []
+    },
+    {
         "id": "9b29710f6c83d99b",
         "type": "inject",
         "z": "8653f3c1d9547602",
